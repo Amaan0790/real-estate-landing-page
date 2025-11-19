@@ -1,5 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
+import CountUp from "react-countup";
 import img from '../assets/images/Group 20.png'
 
 const Overview = () => {
@@ -46,17 +47,23 @@ const Overview = () => {
                     <div className="flex flex-wrap gap-8 sm:gap-12 mt-4">
 
                         <div className="flex flex-col">
-                            <div className="text-3xl sm:text-4xl font-bold">120+</div>
+                            <div className="text-3xl sm:text-4xl font-bold">
+                                <CountUp start={0} end={120} duration={0.8} />+
+                            </div>
                             <div className="text-gray-600">Customers</div>
                         </div>
 
                         <div className="flex flex-col">
-                            <div className="text-3xl sm:text-4xl font-bold">12+</div>
+                            <div className="text-3xl sm:text-4xl font-bold">
+                                <CountUp start={0} end={12} duration={0.8} />+
+                            </div>
                             <div className="text-gray-600">Offices</div>
                         </div>
 
                         <div className="flex flex-col">
-                            <div className="text-3xl sm:text-4xl font-bold">60+</div>
+                            <div className="text-3xl sm:text-4xl font-bold">
+                                <CountUp start={0} end={60} duration={0.8} />+
+                            </div>
                             <div className="text-gray-600">Team Members</div>
                         </div>
 
